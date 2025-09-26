@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hubungi CS - ZENITH OTP</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .container {
+      text-align: center;
+    }
+    .wa-icon {
+      width: 100px;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+    .wa-icon:hover {
+      transform: scale(1.1);
+    }
+    .cs-btn {
+      display: inline-block;
+      opacity: 0;
+      transform: translateY(20px);
+      margin-top: 20px;
+      padding: 15px 30px;
+      font-size: 18px;
+      background: #25D366;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      width: 100%;
+      max-width: 300px;
+      transition: background 0.2s, opacity 0.5s ease, transform 0.5s ease;
+    }
+    .cs-btn:hover {
+      background: #1ebe5a;
+    }
+    .show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Gambar Logo WhatsApp -->
+    <img src="https://apps.microsoft.com/detail/9nksqgp7f2nh?hl=id-ID&gl=ID" 
+         alt="WhatsApp" class="wa-icon" onclick="showButton()">
+    <br>
+    <button id="csButton" class="cs-btn" onclick="openWhatsApp()">Hubungi CS Kami</button>
+  </div>
+
+  <script>
+    function showButton() {
+      const btn = document.getElementById("csButton");
+      btn.classList.add("show");
+    }
+
+    function openWhatsApp() {
+      window.location.href = "https://wa.me/6285945499358";
+    }
+  </script>
+</body>
+    </html>
